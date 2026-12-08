@@ -6,7 +6,7 @@ name: Publish
 # npm publishing activates once the NPM_TOKEN secret is added to this repo.
 # Until then the workflow packs the tarball and attaches it to the tag's
 # GitHub Release — the package stays installable via:
-#   npm i -g github:stromplayz/FCX-NPM
+#   npm i -g github:stromplayz/FocusCaseX-CLI
 
 on:
   push:
@@ -51,7 +51,7 @@ jobs:
       - name: npm publish skipped (NPM_TOKEN missing)
         if: steps.token.outputs.set != 'true'
         run: |
-          echo "npm publish skipped — add the NPM_TOKEN secret; the package remains installable via GitHub: npm i -g github:stromplayz/FCX-NPM"
+          echo "npm publish skipped — add the NPM_TOKEN secret; the package remains installable via GitHub: npm i -g github:stromplayz/FocusCaseX-CLI"
 
       - name: Pack tarball
         if: steps.token.outputs.set != 'true'

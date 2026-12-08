@@ -20,7 +20,7 @@ Installs the single-file bundle to `~/.focuscasex/bin/fcx` and wires the PATH. R
 
 GitHub package path (same bundle):
 
-    npm install -g github:stromplayz/FCX-NPM
+    npm install -g github:stromplayz/FocusCaseX-CLI
 
 ## Commands
 

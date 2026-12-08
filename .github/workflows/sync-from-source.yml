@@ -31,7 +31,7 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out FCX-NPM
+      - name: Check out FocusCaseX-CLI
         uses: actions/checkout@v4
 
       - name: Check out private source (stromplayz/FocusCaseX-Android-Demo)

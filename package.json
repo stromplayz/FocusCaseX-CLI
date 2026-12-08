@@ -1,5 +1,5 @@
 {
-  "name": "focuscasex",
+  "name": "focuscasex-cli",
   "version": "3.7.0",
   "description": "The FocusCaseX Console — clinic workspace, Extensions marketplace and licence client for the terminal.",
   "type": "module",
@@ -28,10 +28,10 @@
   "homepage": "https://stromplayz.github.io/FocusCaseX-Main-Web",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/stromplayz/FCX-NPM.git"
+    "url": "git+https://github.com/stromplayz/FocusCaseX-CLI.git"
   },
   "bugs": {
-    "url": "https://github.com/stromplayz/FCX-NPM/issues"
+    "url": "https://github.com/stromplayz/FocusCaseX-CLI/issues"
   },
   "license": "MIT"
 }
